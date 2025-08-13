@@ -1,0 +1,146 @@
+/* .food-item{ */
+/* .service-item {
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px #00000015;
+    transition: 0.3s;
+    animation: fadeIn 1s;
+} */
+
+/* Parent container holding all cards */
+.service-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Card */
+.service-item {
+    width: 300px;
+    height: 460px; /* fixed height for uniformity */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px #00000015;
+    transition: 0.3s;
+    animation: fadeIn 1s;
+}
+
+/* Image container */
+.service-item-image {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+/* Info section fills remaining space */
+.service-item-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Description clamps to 3 lines */
+.service-item-desc {
+    color: #676767;
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+}
+
+/* .food-item:hover{ */
+.service-item:hover {
+    transform: scale(1.02);
+}
+
+/* .food-item-img-container{ */
+.service-item-img-container {
+    position: relative;
+}
+
+/* .food-item-img-container .add{ */
+.service-item-img-container .add {
+
+    width: 35px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+/* .food-item-img-container .add:hover{ */
+.service-item-img-container .add:hover {
+    border: 2px solid #FF4C24;
+}
+
+/* .food-item-image{
+.service-item-image {
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+} */
+
+/* .food-item-counter{ */
+.service-item-counter {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px;
+    border-radius: 50px;
+    background-color: white;
+}
+
+/* .food-item-counter img{ */
+.service-item-counter img {
+    width: 30px
+}
+
+/* .food-item-info{
+.service-item-info {
+    text-wrap: balance;
+    padding: 20px;
+} */
+
+/* .food-item-name-rating{ */
+.service-item-name-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* .food-item-name-rating p{ */
+.service-item-name-rating p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* .food-item-name-rating img{ */
+.service-item-name-rating img {
+    width: 70px;
+}
+
+/* .food-item-desc{
+.service-item-desc {
+    color: #676767;
+    font-size: 12px;
+} */
+
+/* .food-item-price{ */
+.service-item-price {
+    color: #FF4C24;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 10px 0px;
+}
